@@ -1,0 +1,19 @@
+# Core ML & Local SLM Inference (CUDA 12.4 compatible)
+torch>=2.2.0
+transformers>=4.44.0
+accelerate>=0.30.0
+datasets>=2.19.0
+huggingface-hub>=0.24.0
+
+# Optional API / Local Ollama Client
+openai>=1.40.0
+requests>=2.31.0
+
+# Agent Tooling, Validation & Testing
+pydantic>=2.7.0
+pytest>=8.0.0
+
+# Analysis & Visualization
+pandas>=2.2.0
+matplotlib>=3.8.0
+tqdm>=4.66.0
